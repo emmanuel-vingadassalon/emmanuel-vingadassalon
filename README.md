@@ -1,23 +1,27 @@
 # Emmanuel Vingadassalon
 
-Étudiant en **BTS SIO option SLAM** (développement d'applications) au lycée Turgot, Paris — promotion 2026-2028.
+Étudiant en 1re année de **BTS SIO option SLAM** (développement d'applications) au lycée Turgot, Paris.
 
-Je cherche un **stage de développement du 10 mai au 4 juillet 2027**, à Paris / Île-de-France ou à Genève / Lausanne.
+Je cherche un **stage de développement de 8 semaines, du 10 mai au 4 juillet 2027**, à Paris / Île-de-France ou à Genève / Lausanne.
 
-## Ce que j'apprends cette année
+## Projets mis en ligne
 
-- Algorithmique et développement d'applications (HTML, CSS, JavaScript, SQL, PHP ou Python selon le programme)
-- Bases de données, cybersécurité, gestion de projet
-- Git et GitHub : chaque projet publié ici a un README que je rédige moi-même, et je sais expliquer ce que j'ai codé
+Ces trois projets ont été réalisés avec l'assistant de code **Claude Code (IA)** : le code est généré par l'IA. Ma méthode : écrire le besoin et les contraintes (RGPD, accessibilité), vérifier le résultat sur le site, faire corriger, publier.
 
-## Avant le code
+- **[Musée des réussites de l'Humanité](https://emmanuel-vingadassalon.github.io/musee-des-reussites/)** · Nuit de l'Info 2026 (3-4 décembre), chef d'une équipe de 3 étudiants. Musée 3D dans le navigateur, 22 œuvres animées, visite guidée avec audioguide, version facile à lire (FALC), navigation au clavier, aucun cookie. [Code du projet](https://github.com/emmanuel-vingadassalon/musee-des-reussites)
+- **[Petite Vitrine](https://petitevitrine.fr)** · sites vitrines pour commerces, générés en Python et hébergés sur Cloudflare Workers, paiement par abonnement Stripe. Offre publiée, aucun client à ce jour.
+- **Veille MOE** · alertes d'appels d'offres publics (Python, GitHub Actions, Supabase, API Claude, Stripe). Proposé à 306 cabinets : 2 essais, aucun client payant, projet arrêté. Leçon : valider le besoin avant de construire.
 
-Bac STMG spécialité gestion et finance (2026). Je comprends un besoin métier avant d'écrire une ligne de code : lecture d'un bilan, conduite d'entretiens, étude de marché.
+## Vu en cours (BTS SIO, 1re année)
 
-## Projets
+Page vitrine en HTML/CSS, algorithmique en Python, SQL (création de tables, requêtes), modélisation MCD/MLD, bases de PHP.
 
-Les dépôts arrivent au fil de l'année, un par trimestre. Premier projet prévu en novembre 2026.
+En stage, je veux apprendre à écrire et relire ce code moi-même, au sein d'une équipe.
+
+## Avant le BTS
+
+Bac STMG gestion et finance, mention assez bien (2026). Service civique au Stade Ressontois, club de football (2025-2026).
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/emmanuel-vingadassalon/) · emmanuel190808@gmail.com
+[LinkedIn](https://www.linkedin.com/in/emmanuel-vingadassalon/)
